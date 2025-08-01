@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor de Video.</title>
+    <script src="./main.js" defer></script>
+    <style>
+        .cuadrado{
+    width: 900px; /*ancho*/
+    height: 600px; /*alto*/                                  
+    border-radius: 15px;
+    background-color: rgba(58, 85, 57, 0.918);
+    box-shadow: 15px 15px 9px rgba(50, 53, 51, 0.5);
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.video{
+    width: 80% ; 
+    height: 60%  ;
+    border-radius: 5px;
+    
+}
+
+
+.contenedor-controles{
+height: 10%;
+width: 80%;
+display: flex;
+flex-direction: row;
+justify-content: space-evenly;
+align-items: center;
+background-color: aliceblue;
+}
+
+.boton{
+    width: 32px;
+    height: 32px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.contenedor-progreso
+{
+    width: 50%;
+    height: 40%;
+    border: 2px solid black;
+
+}
+
+.contenedor-volumen
+{
+    width: 17%;
+    height: 40%;
+    border: 2px solid black;
+ 
+}
+
+
+.play{
+    background-image: url('./Play.jpg');
+}
+
+.pause{
+    background-image: url('./Pause.jpg');
+}
+
+.next{
+    background-image: url('./Siguiente.jpg');
+}
+
+
+.back{
+    background-image: url('./Anterior.jpg');
+}
+
+.fullscreen{
+    background-image: url('./Full.png');
+}
+
+.boton:hover
+{
+    transform: scale(1.08);
+}
+
+.progreso{
+    width: 0%;
+    height: 100%;
+    background-color: rgb(59, 63, 68);
+}
+
+    </style>
+</head>
+<body>
+    <div class="cuadrado">
+        <video src="" class="video"></video>
+        <div class="contenedor-controles">
+          <div class="boton play"></div>  
+          <div class="contenedor-progreso">
+            <div class="progreso"></div>
+            </div>
+          <div class="contenedor-volumen"></div>
+          <div class="boton fullscreen"></div>
+          <div class="boton back"></div>
+          <div class="boton next"></div>
+    </div>
+   
+
+    </div>
+    
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+
+.cuadrado{
+    width: 900px;
+    height: 600px;
+    border-radius: 15px;
+    background-color: rgba(58, 85, 57, 0.918);
+    box-shadow: 0px 2px 6px rgba(8, 29, 10, 0.747);
+    margin: auto;
+}
